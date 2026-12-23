@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; --bg:#e8eef5; --card:#fff; --text:#17263c; --accent:#1f5fbf; }
+@media (prefers-color-scheme: dark) { :root { --bg:#101a2b; --card:#1b2942; --text:#e6edf7; --accent:#6ea8ff; } }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 24px; }
+main { max-width: 480px; margin: auto; background: var(--card); padding: 24px; border-radius: 10px; }
+form { display: flex; gap: 8px; }
+input[aria-label] { flex: 1; min-width: 0; padding: 10px; font-size: 1rem; }
+button { padding: 10px 14px; border: 0; border-radius: 6px; background: var(--accent); color: var(--card); cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--bg); }
+li span { flex: 1; overflow-wrap: anywhere; }
+li.done span { text-decoration: line-through; opacity: .6; }
